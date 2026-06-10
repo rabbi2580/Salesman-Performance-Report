@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Customer_ID,Question_1,Question_2,Question_3,Question_4,Question_5,Question_6,Question_7,Question_8,Question_9,Question_10
+PROD_001,Smartphone,CUST_0001,Agree,Agree,Agree,Disagree,Confused,Disagree,Disagree,Confused,Disagree,Agree
+PROD_001,Smartphone,CUST_0002,Confused,Disagree,Confused,Agree,Agree,Agree,Confused,Agree,Disagree,Disagree
+PROD_001,Smartphone,CUST_0003,Confused,Agree,Disagree,Disagree,Confused,Disagree,Disagree,Disagree,Confused,Disagree
+PROD_001,Smartphone,CUST_0004,Confused,Disagree,Disagree,Disagree,Agree,Agree,Agree,Confused,Confused,Agree
+PROD_001,Smartphone,CUST_0005,Confused,Confused,Confused,Disagree,Disagree,Confused,Disagree,Confused,Agree,Disagree
+PROD_001,Smartphone,CUST_0006,Agree,Disagree,Confused,Disagree,Confused,Agree,Disagree,Disagree,Confused,Agree
+PROD_001,Smartphone,CUST_0007,Agree,Disagree,Agree,Agree,Confused,Disagree,Disagree,Disagree,Confused,Confused
+PROD_001,Smartphone,CUST_0008,Confused,Agree,Confused,Disagree,Disagree,Disagree,Confused,Agree,Confused,Disagree
+PROD_001,Smartphone,CUST_0009,Agree,Agree,Disagree,Confused,Disagree,Disagree,Agree,Confused,Disagree,Agree
+PROD_001,Smartphone,CUST_0010,Confused,Disagree,Disagree,Disagree,Confused,Disagree,Confused,Confused,Disagree,Confused
+PROD_002,Laptop,CUST_0011,Agree,Disagree,Confused,Disagree,Disagree,Agree,Agree,Confused,Agree,Confused
+PROD_002,Laptop,CUST_0012,Agree,Agree,Confused,Confused,Disagree,Confused,Agree,Agree,Confused,Agree
+PROD_002,Laptop,CUST_0013,Disagree,Disagree,Disagree,Agree,Agree,Confused,Disagree,Confused,Confused,Disagree
+PROD_002,Laptop,CUST_0014,Agree,Confused,Disagree,Disagree,Disagree,Confused,Disagree,Confused,Confused,Confused
+PROD_002,Laptop,CUST_0015,Disagree,Agree,Confused,Confused,Disagree,Confused,Disagree,Disagree,Disagree,Agree
+PROD_002,Laptop,CUST_0016,Agree,Confused,Disagree,Confused,Disagree,Confused,Confused,Agree,Agree,Confused
+PROD_002,Laptop,CUST_0017,Agree,Disagree,Agree,Confused,Disagree,Agree,Confused,Disagree,Confused,Confused
+PROD_002,Laptop,CUST_0018,Confused,Confused,Confused,Confused,Confused,Confused,Disagree,Disagree,Agree,Disagree
+PROD_002,Laptop,CUST_0019,Confused,Confused,Confused,Disagree,Agree,Disagree,Agree,Confused,Agree,Confused
+PROD_002,Laptop,CUST_0020,Agree,Disagree,Agree,Disagree,Disagree,Agree,Disagree,Confused,Agree,Confused
+PROD_003,Headphones,CUST_0021,Disagree,Disagree,Agree,Disagree,Confused,Disagree,Confused,Agree,Confused,Disagree
+PROD_003,Headphones,CUST_0022,Disagree,Disagree,Disagree,Confused,Confused,Agree,Disagree,Agree,Disagree,Confused
+PROD_003,Headphones,CUST_0023,Confused,Confused,Disagree,Disagree,Confused,Agree,Confused,Agree,Disagree,Disagree
+PROD_003,Headphones,CUST_0024,Confused,Disagree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Confused
+PROD_003,Headphones,CUST_0025,Confused,Disagree,Confused,Agree,Disagree,Agree,Confused,Confused,Confused,Disagree
+PROD_003,Headphones,CUST_0026,Agree,Confused,Agree,Confused,Disagree,Agree,Confused,Confused,Disagree,Disagree
+PROD_003,Headphones,CUST_0027,Confused,Confused,Disagree,Agree,Agree,Disagree,Confused,Agree,Disagree,Confused
+PROD_003,Headphones,CUST_0028,Agree,Confused,Agree,Agree,Agree,Confused,Confused,Agree,Disagree,Agree
+PROD_003,Headphones,CUST_0029,Disagree,Confused,Confused,Confused,Disagree,Confused,Confused,Disagree,Confused,Agree
+PROD_003,Headphones,CUST_0030,Agree,Agree,Agree,Disagree,Disagree,Agree,Agree,Agree,Disagree,Agree
+PROD_004,TV,CUST_0031,Confused,Agree,Disagree,Confused,Agree,Agree,Disagree,Confused,Disagree,Disagree
+PROD_004,TV,CUST_0032,Confused,Disagree,Confused,Disagree,Agree,Agree,Agree,Confused,Agree,Disagree
+PROD_004,TV,CUST_0033,Agree,Disagree,Disagree,Disagree,Agree,Disagree,Confused,Confused,Agree,Confused
+PROD_004,TV,CUST_0034,Agree,Confused,Confused,Agree,Agree,Confused,Agree,Agree,Agree,Agree
+PROD_004,TV,CUST_0035,Confused,Confused,Confused,Agree,Confused,Disagree,Disagree,Disagree,Disagree,Agree
+PROD_004,TV,CUST_0036,Disagree,Agree,Confused,Confused,Confused,Confused,Confused,Agree,Confused,Disagree
+PROD_004,TV,CUST_0037,Confused,Confused,Disagree,Disagree,Disagree,Disagree,Confused,Disagree,Agree,Agree
+PROD_004,TV,CUST_0038,Disagree,Agree,Disagree,Confused,Disagree,Agree,Disagree,Agree,Confused,Disagree
+PROD_004,TV,CUST_0039,Disagree,Agree,Disagree,Agree,Confused,Disagree,Agree,Agree,Confused,Disagree
+PROD_004,TV,CUST_0040,Confused,Confused,Disagree,Disagree,Agree,Agree,Agree,Disagree,Disagree,Confused
+PROD_005,Smartwatch,CUST_0041,Agree,Disagree,Agree,Confused,Disagree,Confused,Agree,Confused,Disagree,Agree
+PROD_005,Smartwatch,CUST_0042,Disagree,Confused,Agree,Agree,Confused,Confused,Disagree,Confused,Disagree,Confused
+PROD_005,Smartwatch,CUST_0043,Disagree,Disagree,Agree,Agree,Confused,Disagree,Disagree,Disagree,Confused,Confused
+PROD_005,Smartwatch,CUST_0044,Agree,Agree,Confused,Agree,Confused,Disagree,Confused,Confused,Confused,Agree
+PROD_005,Smartwatch,CUST_0045,Confused,Confused,Confused,Agree,Disagree,Agree,Agree,Confused,Confused,Confused
+PROD_005,Smartwatch,CUST_0046,Confused,Disagree,Confused,Agree,Confused,Agree,Agree,Confused,Agree,Agree
+PROD_005,Smartwatch,CUST_0047,Agree,Agree,Confused,Agree,Agree,Confused,Disagree,Confused,Confused,Agree
+PROD_005,Smartwatch,CUST_0048,Agree,Agree,Agree,Confused,Disagree,Confused,Disagree,Disagree,Agree,Disagree
+PROD_005,Smartwatch,CUST_0049,Disagree,Agree,Disagree,Agree,Disagree,Agree,Agree,Agree,Disagree,Confused
+PROD_005,Smartwatch,CUST_0050,Confused,Confused,Agree,Confused,Disagree,Confused,Disagree,Disagree,Confused,Disagree
+PROD_006,Tablet,CUST_0051,Confused,Agree,Confused,Confused,Confused,Agree,Disagree,Agree,Agree,Disagree
+PROD_006,Tablet,CUST_0052,Confused,Disagree,Confused,Confused,Disagree,Disagree,Agree,Confused,Confused,Disagree
+PROD_006,Tablet,CUST_0053,Disagree,Confused,Agree,Disagree,Agree,Disagree,Disagree,Confused,Disagree,Disagree
+PROD_006,Tablet,CUST_0054,Confused,Agree,Disagree,Disagree,Confused,Confused,Agree,Confused,Disagree,Confused
+PROD_006,Tablet,CUST_0055,Confused,Agree,Disagree,Disagree,Agree,Confused,Agree,Agree,Disagree,Confused
+PROD_006,Tablet,CUST_0056,Agree,Agree,Agree,Disagree,Agree,Confused,Agree,Confused,Confused,Disagree
+PROD_006,Tablet,CUST_0057,Confused,Confused,Disagree,Disagree,Confused,Confused,Disagree,Confused,Disagree,Disagree
+PROD_006,Tablet,CUST_0058,Disagree,Confused,Confused,Agree,Confused,Disagree,Agree,Disagree,Agree,Disagree
+PROD_006,Tablet,CUST_0059,Agree,Confused,Disagree,Agree,Disagree,Disagree,Confused,Agree,Confused,Confused
+PROD_006,Tablet,CUST_0060,Agree,Agree,Disagree,Confused,Disagree,Disagree,Agree,Disagree,Agree,Agree
+PROD_007,Camera,CUST_0061,Agree,Agree,Agree,Disagree,Agree,Agree,Confused,Confused,Confused,Confused
+PROD_007,Camera,CUST_0062,Agree,Agree,Agree,Agree,Confused,Confused,Agree,Agree,Disagree,Agree
+PROD_007,Camera,CUST_0063,Disagree,Disagree,Disagree,Confused,Confused,Disagree,Agree,Disagree,Disagree,Disagree
+PROD_007,Camera,CUST_0064,Disagree,Confused,Agree,Disagree,Disagree,Disagree,Confused,Disagree,Disagree,Confused
+PROD_007,Camera,CUST_0065,Confused,Agree,Disagree,Confused,Confused,Agree,Agree,Agree,Disagree,Confused
+PROD_007,Camera,CUST_0066,Agree,Confused,Confused,Agree,Disagree,Agree,Agree,Agree,Agree,Agree
+PROD_007,Camera,CUST_0067,Confused,Agree,Disagree,Confused,Disagree,Confused,Agree,Confused,Agree,Confused
+PROD_007,Camera,CUST_0068,Confused,Disagree,Disagree,Disagree,Confused,Disagree,Disagree,Agree,Confused,Confused
+PROD_007,Camera,CUST_0069,Confused,Confused,Agree,Disagree,Agree,Agree,Confused,Agree,Agree,Disagree
+PROD_007,Camera,CUST_0070,Agree,Disagree,Agree,Disagree,Confused,Disagree,Confused,Agree,Disagree,Disagree
+PROD_008,Speaker,CUST_0071,Confused,Confused,Agree,Disagree,Confused,Disagree,Confused,Agree,Confused,Agree
+PROD_008,Speaker,CUST_0072,Disagree,Agree,Disagree,Disagree,Confused,Agree,Agree,Agree,Agree,Disagree
+PROD_008,Speaker,CUST_0073,Disagree,Disagree,Agree,Disagree,Confused,Confused,Confused,Disagree,Disagree,Agree
+PROD_008,Speaker,CUST_0074,Disagree,Agree,Agree,Confused,Agree,Confused,Confused,Agree,Disagree,Disagree
+PROD_008,Speaker,CUST_0075,Agree,Agree,Confused,Confused,Confused,Disagree,Agree,Agree,Agree,Disagree
+PROD_008,Speaker,CUST_0076,Confused,Agree,Agree,Disagree,Confused,Agree,Disagree,Confused,Disagree,Confused
+PROD_008,Speaker,CUST_0077,Agree,Confused,Agree,Confused,Agree,Agree,Agree,Confused,Agree,Disagree
+PROD_008,Speaker,CUST_0078,Agree,Agree,Disagree,Agree,Confused,Disagree,Agree,Confused,Confused,Confused
+PROD_008,Speaker,CUST_0079,Disagree,Confused,Confused,Confused,Confused,Confused,Agree,Disagree,Disagree,Disagree
+PROD_008,Speaker,CUST_0080,Disagree,Confused,Confused,Agree,Disagree,Disagree,Confused,Confused,Disagree,Disagree
+PROD_009,Monitor,CUST_0081,Agree,Disagree,Disagree,Confused,Confused,Agree,Confused,Disagree,Disagree,Agree
+PROD_009,Monitor,CUST_0082,Confused,Agree,Agree,Disagree,Confused,Agree,Confused,Disagree,Agree,Agree
+PROD_009,Monitor,CUST_0083,Agree,Agree,Confused,Disagree,Disagree,Confused,Confused,Disagree,Confused,Disagree
+PROD_009,Monitor,CUST_0084,Confused,Confused,Agree,Agree,Disagree,Disagree,Confused,Agree,Confused,Disagree
+PROD_009,Monitor,CUST_0085,Confused,Agree,Agree,Confused,Disagree,Disagree,Confused,Agree,Disagree,Disagree
+PROD_009,Monitor,CUST_0086,Disagree,Disagree,Confused,Disagree,Agree,Confused,Disagree,Confused,Disagree,Confused
+PROD_009,Monitor,CUST_0087,Confused,Disagree,Agree,Disagree,Agree,Confused,Agree,Disagree,Confused,Confused
+PROD_009,Monitor,CUST_0088,Disagree,Agree,Confused,Agree,Disagree,Agree,Confused,Disagree,Agree,Disagree
+PROD_009,Monitor,CUST_0089,Confused,Confused,Agree,Disagree,Agree,Confused,Agree,Disagree,Confused,Confused
+PROD_009,Monitor,CUST_0090,Confused,Confused,Confused,Disagree,Confused,Agree,Confused,Confused,Confused,Disagree
+PROD_010,Keyboard,CUST_0091,Disagree,Agree,Confused,Agree,Disagree,Confused,Agree,Agree,Confused,Agree
+PROD_010,Keyboard,CUST_0092,Disagree,Agree,Agree,Confused,Confused,Disagree,Disagree,Agree,Agree,Confused
+PROD_010,Keyboard,CUST_0093,Confused,Agree,Confused,Disagree,Disagree,Disagree,Disagree,Disagree,Agree,Agree
+PROD_010,Keyboard,CUST_0094,Agree,Confused,Agree,Disagree,Disagree,Agree,Confused,Disagree,Disagree,Confused
+PROD_010,Keyboard,CUST_0095,Confused,Agree,Confused,Confused,Disagree,Disagree,Confused,Agree,Confused,Disagree
+PROD_010,Keyboard,CUST_0096,Disagree,Agree,Disagree,Disagree,Agree,Confused,Disagree,Disagree,Confused,Disagree
+PROD_010,Keyboard,CUST_0097,Agree,Disagree,Agree,Agree,Agree,Confused,Agree,Disagree,Agree,Agree
+PROD_010,Keyboard,CUST_0098,Agree,Agree,Agree,Confused,Disagree,Disagree,Disagree,Agree,Confused,Confused
+PROD_010,Keyboard,CUST_0099,Confused,Agree,Confused,Confused,Agree,Disagree,Confused,Agree,Disagree,Disagree
+PROD_010,Keyboard,CUST_0100,Disagree,Agree,Agree,Agree,Agree,Agree,Agree,Disagree,Confused,Disagree
+PROD_011,Mouse,CUST_0101,Disagree,Disagree,Agree,Disagree,Confused,Confused,Confused,Disagree,Disagree,Confused
+PROD_011,Mouse,CUST_0102,Confused,Agree,Disagree,Disagree,Agree,Agree,Agree,Confused,Confused,Disagree
+PROD_011,Mouse,CUST_0103,Disagree,Confused,Confused,Confused,Confused,Confused,Disagree,Confused,Confused,Confused
+PROD_011,Mouse,CUST_0104,Confused,Agree,Agree,Disagree,Agree,Confused,Agree,Disagree,Agree,Agree
+PROD_011,Mouse,CUST_0105,Disagree,Agree,Confused,Agree,Agree,Disagree,Agree,Disagree,Disagree,Agree
+PROD_011,Mouse,CUST_0106,Disagree,Agree,Disagree,Disagree,Confused,Disagree,Disagree,Disagree,Agree,Agree
+PROD_011,Mouse,CUST_0107,Disagree,Disagree,Confused,Confused,Agree,Confused,Confused,Disagree,Agree,Disagree
+PROD_011,Mouse,CUST_0108,Agree,Confused,Disagree,Disagree,Agree,Disagree,Confused,Confused,Agree,Confused
+PROD_011,Mouse,CUST_0109,Confused,Confused,Agree,Confused,Confused,Confused,Disagree,Disagree,Confused,Agree
+PROD_011,Mouse,CUST_0110,Confused,Disagree,Disagree,Disagree,Disagree,Disagree,Confused,Agree,Agree,Disagree
+PROD_012,Printer,CUST_0111,Disagree,Agree,Agree,Confused,Disagree,Agree,Confused,Confused,Agree,Disagree
+PROD_012,Printer,CUST_0112,Disagree,Confused,Disagree,Disagree,Confused,Confused,Disagree,Agree,Confused,Disagree
+PROD_012,Printer,CUST_0113,Agree,Confused,Disagree,Confused,Agree,Disagree,Confused,Confused,Disagree,Agree
+PROD_012,Printer,CUST_0114,Confused,Disagree,Agree,Agree,Confused,Disagree,Confused,Confused,Agree,Confused
+PROD_012,Printer,CUST_0115,Agree,Confused,Confused,Agree,Confused,Agree,Disagree,Agree,Agree,Disagree
+PROD_012,Printer,CUST_0116,Confused,Agree,Disagree,Confused,Confused,Disagree,Confused,Confused,Agree,Agree
+PROD_012,Printer,CUST_0117,Agree,Agree,Confused,Confused,Agree,Disagree,Disagree,Disagree,Confused,Disagree
+PROD_012,Printer,CUST_0118,Confused,Confused,Confused,Disagree,Agree,Agree,Disagree,Confused,Agree,Confused
+PROD_012,Printer,CUST_0119,Agree,Agree,Confused,Agree,Agree,Disagree,Agree,Confused,Agree,Disagree
+PROD_012,Printer,CUST_0120,Agree,Disagree,Agree,Confused,Agree,Agree,Disagree,Disagree,Confused,Confused
+PROD_013,Router,CUST_0121,Agree,Agree,Disagree,Agree,Disagree,Agree,Disagree,Confused,Agree,Agree
+PROD_013,Router,CUST_0122,Confused,Disagree,Disagree,Agree,Confused,Confused,Disagree,Confused,Confused,Confused
+PROD_013,Router,CUST_0123,Confused,Confused,Confused,Agree,Disagree,Confused,Disagree,Agree,Disagree,Disagree
+PROD_013,Router,CUST_0124,Confused,Agree,Agree,Disagree,Confused,Disagree,Disagree,Agree,Agree,Agree
+PROD_013,Router,CUST_0125,Agree,Confused,Agree,Disagree,Agree,Confused,Disagree,Disagree,Confused,Agree
+PROD_013,Router,CUST_0126,Confused,Agree,Disagree,Disagree,Disagree,Confused,Confused,Confused,Agree,Confused
+PROD_013,Router,CUST_0127,Disagree,Disagree,Agree,Confused,Agree,Confused,Disagree,Confused,Agree,Disagree
+PROD_013,Router,CUST_0128,Confused,Confused,Disagree,Agree,Disagree,Disagree,Agree,Confused,Agree,Disagree
+PROD_013,Router,CUST_0129,Agree,Confused,Confused,Confused,Agree,Confused,Disagree,Disagree,Confused,Agree
+PROD_013,Router,CUST_0130,Disagree,Agree,Agree,Confused,Agree,Confused,Confused,Disagree,Disagree,Confused
+PROD_014,Charger,CUST_0131,Agree,Agree,Confused,Agree,Disagree,Confused,Confused,Confused,Disagree,Confused
+PROD_014,Charger,CUST_0132,Confused,Confused,Disagree,Disagree,Disagree,Agree,Agree,Agree,Agree,Agree
+PROD_014,Charger,CUST_0133,Confused,Agree,Disagree,Disagree,Confused,Disagree,Confused,Agree,Agree,Confused
+PROD_014,Charger,CUST_0134,Confused,Confused,Agree,Agree,Confused,Confused,Disagree,Disagree,Confused,Agree
+PROD_014,Charger,CUST_0135,Agree,Confused,Disagree,Agree,Confused,Agree,Agree,Confused,Agree,Disagree
+PROD_014,Charger,CUST_0136,Confused,Confused,Agree,Confused,Confused,Disagree,Confused,Agree,Agree,Confused
+PROD_014,Charger,CUST_0137,Disagree,Agree,Agree,Disagree,Agree,Disagree,Confused,Disagree,Agree,Confused
+PROD_014,Charger,CUST_0138,Agree,Disagree,Agree,Confused,Confused,Confused,Agree,Disagree,Confused,Disagree
+PROD_014,Charger,CUST_0139,Confused,Disagree,Agree,Confused,Agree,Confused,Disagree,Disagree,Confused,Agree
+PROD_014,Charger,CUST_0140,Agree,Agree,Confused,Disagree,Confused,Confused,Agree,Confused,Confused,Confused
+PROD_015,Power Bank,CUST_0141,Confused,Disagree,Disagree,Disagree,Disagree,Confused,Agree,Disagree,Confused,Agree
+PROD_015,Power Bank,CUST_0142,Confused,Confused,Confused,Disagree,Agree,Confused,Agree,Confused,Agree,Confused
+PROD_015,Power Bank,CUST_0143,Agree,Confused,Agree,Disagree,Agree,Confused,Disagree,Agree,Confused,Agree
+PROD_015,Power Bank,CUST_0144,Disagree,Disagree,Confused,Agree,Confused,Disagree,Agree,Agree,Disagree,Confused
+PROD_015,Power Bank,CUST_0145,Disagree,Confused,Disagree,Disagree,Agree,Confused,Confused,Confused,Disagree,Confused
+PROD_015,Power Bank,CUST_0146,Agree,Confused,Agree,Confused,Disagree,Disagree,Agree,Agree,Disagree,Confused
+PROD_015,Power Bank,CUST_0147,Agree,Confused,Disagree,Confused,Confused,Agree,Confused,Confused,Disagree,Confused
+PROD_015,Power Bank,CUST_0148,Disagree,Confused,Disagree,Confused,Agree,Confused,Agree,Confused,Confused,Confused
+PROD_015,Power Bank,CUST_0149,Disagree,Disagree,Confused,Agree,Disagree,Confused,Disagree,Agree,Confused,Confused
+PROD_015,Power Bank,CUST_0150,Confused,Disagree,Confused,Disagree,Agree,Agree,Agree,Confused,Agree,Agree
+PROD_016,Backpack,CUST_0151,Confused,Agree,Confused,Confused,Disagree,Agree,Confused,Agree,Agree,Agree
+PROD_016,Backpack,CUST_0152,Agree,Disagree,Agree,Confused,Confused,Disagree,Confused,Confused,Disagree,Confused
+PROD_016,Backpack,CUST_0153,Disagree,Agree,Disagree,Agree,Agree,Disagree,Disagree,Confused,Confused,Agree
+PROD_016,Backpack,CUST_0154,Confused,Agree,Confused,Confused,Agree,Agree,Disagree,Agree,Disagree,Confused
+PROD_016,Backpack,CUST_0155,Agree,Confused,Agree,Agree,Agree,Agree,Disagree,Confused,Agree,Disagree
+PROD_016,Backpack,CUST_0156,Agree,Disagree,Confused,Disagree,Disagree,Disagree,Confused,Confused,Confused,Disagree
+PROD_016,Backpack,CUST_0157,Agree,Confused,Confused,Disagree,Disagree,Agree,Agree,Confused,Disagree,Agree
+PROD_016,Backpack,CUST_0158,Agree,Confused,Disagree,Disagree,Agree,Agree,Agree,Confused,Confused,Confused
+PROD_016,Backpack,CUST_0159,Disagree,Confused,Agree,Disagree,Confused,Confused,Agree,Disagree,Disagree,Disagree
+PROD_016,Backpack,CUST_0160,Disagree,Disagree,Confused,Confused,Confused,Confused,Confused,Confused,Agree,Disagree
+PROD_017,Wallet,CUST_0161,Confused,Confused,Agree,Agree,Confused,Disagree,Confused,Disagree,Confused,Agree
+PROD_017,Wallet,CUST_0162,Agree,Confused,Disagree,Agree,Confused,Agree,Confused,Disagree,Agree,Agree
+PROD_017,Wallet,CUST_0163,Disagree,Confused,Agree,Disagree,Agree,Confused,Confused,Confused,Agree,Agree
+PROD_017,Wallet,CUST_0164,Agree,Agree,Disagree,Disagree,Confused,Disagree,Disagree,Agree,Confused,Confused
+PROD_017,Wallet,CUST_0165,Disagree,Confused,Confused,Agree,Disagree,Agree,Disagree,Disagree,Confused,Confused
+PROD_017,Wallet,CUST_0166,Disagree,Confused,Disagree,Agree,Agree,Confused,Disagree,Confused,Agree,Disagree
+PROD_017,Wallet,CUST_0167,Disagree,Agree,Agree,Disagree,Confused,Confused,Confused,Confused,Confused,Confused
+PROD_017,Wallet,CUST_0168,Confused,Disagree,Disagree,Disagree,Confused,Disagree,Confused,Agree,Disagree,Disagree
+PROD_017,Wallet,CUST_0169,Confused,Disagree,Agree,Disagree,Confused,Confused,Agree,Disagree,Confused,Disagree
+PROD_017,Wallet,CUST_0170,Confused,Confused,Agree,Agree,Disagree,Disagree,Agree,Disagree,Disagree,Confused
+PROD_018,Sneakers,CUST_0171,Confused,Confused,Agree,Agree,Confused,Agree,Disagree,Agree,Agree,Agree
+PROD_018,Sneakers,CUST_0172,Disagree,Disagree,Agree,Disagree,Confused,Agree,Confused,Disagree,Agree,Disagree
+PROD_018,Sneakers,CUST_0173,Confused,Disagree,Disagree,Confused,Confused,Confused,Disagree,Confused,Confused,Confused
+PROD_018,Sneakers,CUST_0174,Agree,Disagree,Confused,Disagree,Disagree,Disagree,Disagree,Disagree,Agree,Agree
+PROD_018,Sneakers,CUST_0175,Agree,Confused,Disagree,Disagree,Agree,Disagree,Agree,Disagree,Agree,Agree
+PROD_018,Sneakers,CUST_0176,Disagree,Agree,Agree,Agree,Agree,Confused,Confused,Disagree,Agree,Confused
+PROD_018,Sneakers,CUST_0177,Disagree,Disagree,Disagree,Confused,Confused,Disagree,Confused,Disagree,Confused,Disagree
+PROD_018,Sneakers,CUST_0178,Agree,Agree,Agree,Confused,Confused,Agree,Confused,Confused,Agree,Disagree
+PROD_018,Sneakers,CUST_0179,Disagree,Confused,Confused,Confused,Confused,Disagree,Disagree,Disagree,Confused,Confused
+PROD_018,Sneakers,CUST_0180,Confused,Agree,Disagree,Agree,Agree,Confused,Confused,Agree,Confused,Disagree
+PROD_019,Sunglasses,CUST_0181,Disagree,Disagree,Agree,Agree,Disagree,Disagree,Confused,Agree,Disagree,Agree
+PROD_019,Sunglasses,CUST_0182,Agree,Agree,Disagree,Agree,Disagree,Confused,Agree,Confused,Disagree,Confused
+PROD_019,Sunglasses,CUST_0183,Disagree,Agree,Agree,Confused,Disagree,Disagree,Disagree,Agree,Disagree,Disagree
+PROD_019,Sunglasses,CUST_0184,Confused,Confused,Confused,Disagree,Disagree,Disagree,Agree,Confused,Confused,Disagree
+PROD_019,Sunglasses,CUST_0185,Agree,Agree,Disagree,Disagree,Disagree,Agree,Confused,Agree,Disagree,Confused
+PROD_019,Sunglasses,CUST_0186,Agree,Disagree,Agree,Disagree,Disagree,Disagree,Confused,Agree,Agree,Confused
+PROD_019,Sunglasses,CUST_0187,Disagree,Disagree,Confused,Confused,Confused,Confused,Disagree,Confused,Confused,Disagree
+PROD_019,Sunglasses,CUST_0188,Confused,Disagree,Disagree,Agree,Agree,Agree,Confused,Disagree,Disagree,Confused
+PROD_019,Sunglasses,CUST_0189,Confused,Agree,Confused,Disagree,Agree,Agree,Confused,Disagree,Disagree,Disagree
+PROD_019,Sunglasses,CUST_0190,Confused,Disagree,Confused,Disagree,Agree,Disagree,Confused,Disagree,Agree,Disagree
+PROD_020,Watch,CUST_0191,Agree,Agree,Disagree,Confused,Confused,Disagree,Confused,Agree,Disagree,Disagree
+PROD_020,Watch,CUST_0192,Confused,Confused,Confused,Disagree,Disagree,Confused,Confused,Agree,Agree,Agree
+PROD_020,Watch,CUST_0193,Disagree,Agree,Confused,Disagree,Agree,Confused,Confused,Disagree,Disagree,Confused
+PROD_020,Watch,CUST_0194,Agree,Agree,Confused,Agree,Agree,Agree,Disagree,Agree,Agree,Agree
+PROD_020,Watch,CUST_0195,Disagree,Confused,Confused,Agree,Agree,Disagree,Agree,Confused,Confused,Confused
+PROD_020,Watch,CUST_0196,Agree,Agree,Confused,Confused,Confused,Agree,Disagree,Agree,Confused,Disagree
+PROD_020,Watch,CUST_0197,Agree,Confused,Disagree,Disagree,Agree,Agree,Disagree,Agree,Disagree,Disagree
+PROD_020,Watch,CUST_0198,Confused,Confused,Disagree,Agree,Confused,Agree,Disagree,Disagree,Agree,Agree
+PROD_020,Watch,CUST_0199,Confused,Disagree,Confused,Disagree,Confused,Confused,Agree,Disagree,Confused,Agree
+PROD_020,Watch,CUST_0200,Confused,Confused,Agree,Disagree,Agree,Agree,Agree,Disagree,Confused,Agree
+PROD_021,Jacket,CUST_0201,Disagree,Agree,Disagree,Disagree,Agree,Confused,Disagree,Disagree,Disagree,Confused
+PROD_021,Jacket,CUST_0202,Disagree,Agree,Disagree,Agree,Confused,Agree,Agree,Confused,Agree,Agree
+PROD_021,Jacket,CUST_0203,Confused,Disagree,Disagree,Confused,Agree,Confused,Confused,Agree,Agree,Confused
+PROD_021,Jacket,CUST_0204,Disagree,Confused,Disagree,Disagree,Disagree,Agree,Confused,Agree,Confused,Disagree
+PROD_021,Jacket,CUST_0205,Disagree,Agree,Disagree,Agree,Agree,Disagree,Disagree,Disagree,Confused,Agree
+PROD_021,Jacket,CUST_0206,Agree,Agree,Agree,Disagree,Disagree,Disagree,Confused,Confused,Disagree,Disagree
+PROD_021,Jacket,CUST_0207,Agree,Confused,Agree,Confused,Agree,Confused,Disagree,Disagree,Confused,Disagree
+PROD_021,Jacket,CUST_0208,Agree,Agree,Agree,Confused,Agree,Confused,Disagree,Confused,Confused,Disagree
+PROD_021,Jacket,CUST_0209,Disagree,Confused,Agree,Agree,Disagree,Agree,Confused,Disagree,Disagree,Confused
+PROD_021,Jacket,CUST_0210,Confused,Confused,Confused,Confused,Confused,Disagree,Agree,Agree,Disagree,Confused
+PROD_022,T-Shirt,CUST_0211,Agree,Disagree,Confused,Agree,Agree,Disagree,Agree,Confused,Disagree,Disagree
+PROD_022,T-Shirt,CUST_0212,Confused,Confused,Confused,Disagree,Agree,Disagree,Agree,Confused,Disagree,Agree
+PROD_022,T-Shirt,CUST_0213,Disagree,Disagree,Agree,Agree,Agree,Disagree,Agree,Confused,Disagree,Agree
+PROD_022,T-Shirt,CUST_0214,Disagree,Disagree,Agree,Agree,Confused,Agree,Agree,Confused,Confused,Disagree
+PROD_022,T-Shirt,CUST_0215,Confused,Disagree,Agree,Disagree,Agree,Agree,Disagree,Agree,Agree,Disagree
+PROD_022,T-Shirt,CUST_0216,Confused,Confused,Confused,Agree,Confused,Confused,Confused,Agree,Disagree,Disagree
+PROD_022,T-Shirt,CUST_0217,Agree,Agree,Disagree,Agree,Disagree,Agree,Disagree,Disagree,Confused,Confused
+PROD_022,T-Shirt,CUST_0218,Agree,Agree,Disagree,Disagree,Confused,Confused,Confused,Disagree,Agree,Disagree
+PROD_022,T-Shirt,CUST_0219,Confused,Agree,Confused,Disagree,Confused,Confused,Disagree,Agree,Agree,Disagree
+PROD_022,T-Shirt,CUST_0220,Agree,Agree,Confused,Agree,Disagree,Disagree,Agree,Disagree,Disagree,Confused
+PROD_023,Jeans,CUST_0221,Agree,Disagree,Disagree,Confused,Disagree,Agree,Agree,Agree,Agree,Confused
+PROD_023,Jeans,CUST_0222,Disagree,Agree,Disagree,Confused,Agree,Disagree,Agree,Agree,Disagree,Confused
+PROD_023,Jeans,CUST_0223,Agree,Disagree,Confused,Agree,Confused,Confused,Agree,Agree,Confused,Disagree
+PROD_023,Jeans,CUST_0224,Agree,Confused,Disagree,Disagree,Agree,Disagree,Agree,Confused,Disagree,Confused
+PROD_023,Jeans,CUST_0225,Confused,Disagree,Disagree,Confused,Disagree,Disagree,Confused,Agree,Disagree,Confused
+PROD_023,Jeans,CUST_0226,Agree,Agree,Agree,Disagree,Confused,Agree,Confused,Disagree,Agree,Disagree
+PROD_023,Jeans,CUST_0227,Disagree,Confused,Confused,Agree,Confused,Confused,Confused,Agree,Confused,Agree
+PROD_023,Jeans,CUST_0228,Disagree,Confused,Agree,Confused,Confused,Agree,Disagree,Disagree,Agree,Agree
+PROD_023,Jeans,CUST_0229,Agree,Agree,Agree,Disagree,Confused,Agree,Agree,Confused,Confused,Disagree
+PROD_023,Jeans,CUST_0230,Agree,Disagree,Confused,Disagree,Confused,Confused,Disagree,Confused,Confused,Confused
+PROD_024,Hat,CUST_0231,Confused,Disagree,Agree,Agree,Agree,Confused,Confused,Confused,Confused,Disagree
+PROD_024,Hat,CUST_0232,Agree,Disagree,Confused,Disagree,Confused,Disagree,Confused,Confused,Confused,Confused
+PROD_024,Hat,CUST_0233,Disagree,Disagree,Confused,Confused,Agree,Disagree,Disagree,Disagree,Confused,Disagree
+PROD_024,Hat,CUST_0234,Confused,Confused,Disagree,Disagree,Agree,Agree,Agree,Disagree,Agree,Confused
+PROD_024,Hat,CUST_0235,Agree,Agree,Confused,Agree,Agree,Confused,Agree,Confused,Disagree,Confused
+PROD_024,Hat,CUST_0236,Agree,Disagree,Disagree,Disagree,Disagree,Agree,Agree,Agree,Disagree,Disagree
+PROD_024,Hat,CUST_0237,Disagree,Agree,Disagree,Agree,Agree,Agree,Disagree,Agree,Confused,Disagree
+PROD_024,Hat,CUST_0238,Confused,Disagree,Agree,Disagree,Disagree,Disagree,Agree,Confused,Disagree,Confused
+PROD_024,Hat,CUST_0239,Disagree,Disagree,Confused,Agree,Confused,Agree,Disagree,Disagree,Confused,Disagree
+PROD_024,Hat,CUST_0240,Disagree,Disagree,Confused,Agree,Agree,Disagree,Agree,Disagree,Confused,Disagree
+PROD_025,Scarf,CUST_0241,Disagree,Disagree,Confused,Confused,Disagree,Confused,Confused,Agree,Disagree,Agree
+PROD_025,Scarf,CUST_0242,Disagree,Disagree,Confused,Agree,Agree,Agree,Confused,Disagree,Disagree,Agree
+PROD_025,Scarf,CUST_0243,Agree,Agree,Disagree,Agree,Confused,Confused,Agree,Disagree,Confused,Confused
+PROD_025,Scarf,CUST_0244,Confused,Disagree,Confused,Agree,Confused,Confused,Disagree,Confused,Disagree,Disagree
+PROD_025,Scarf,CUST_0245,Disagree,Agree,Confused,Agree,Confused,Confused,Disagree,Confused,Confused,Disagree
+PROD_025,Scarf,CUST_0246,Confused,Confused,Agree,Disagree,Confused,Agree,Confused,Confused,Disagree,Disagree
+PROD_025,Scarf,CUST_0247,Disagree,Agree,Confused,Disagree,Agree,Agree,Confused,Agree,Agree,Confused
+PROD_025,Scarf,CUST_0248,Agree,Confused,Agree,Confused,Confused,Disagree,Disagree,Agree,Agree,Disagree
+PROD_025,Scarf,CUST_0249,Agree,Disagree,Disagree,Agree,Confused,Confused,Confused,Disagree,Confused,Disagree
+PROD_025,Scarf,CUST_0250,Confused,Agree,Agree,Agree,Agree,Agree,Confused,Disagree,Disagree,Confused
+PROD_026,Perfume,CUST_0251,Agree,Confused,Confused,Agree,Confused,Disagree,Disagree,Agree,Disagree,Agree
+PROD_026,Perfume,CUST_0252,Agree,Disagree,Confused,Disagree,Confused,Confused,Confused,Disagree,Disagree,Confused
+PROD_026,Perfume,CUST_0253,Disagree,Confused,Agree,Disagree,Confused,Confused,Agree,Disagree,Agree,Agree
+PROD_026,Perfume,CUST_0254,Disagree,Agree,Confused,Agree,Agree,Disagree,Agree,Confused,Confused,Disagree
+PROD_026,Perfume,CUST_0255,Agree,Agree,Agree,Agree,Confused,Confused,Disagree,Agree,Agree,Agree
+PROD_026,Perfume,CUST_0256,Disagree,Confused,Confused,Confused,Agree,Confused,Confused,Agree,Confused,Agree
+PROD_026,Perfume,CUST_0257,Disagree,Confused,Confused,Confused,Agree,Agree,Disagree,Agree,Agree,Agree
+PROD_026,Perfume,CUST_0258,Agree,Disagree,Confused,Confused,Agree,Disagree,Agree,Disagree,Disagree,Disagree
+PROD_026,Perfume,CUST_0259,Agree,Agree,Disagree,Confused,Confused,Disagree,Agree,Confused,Agree,Disagree
+PROD_026,Perfume,CUST_0260,Disagree,Confused,Confused,Disagree,Confused,Disagree,Agree,Confused,Disagree,Agree
+PROD_027,Shampoo,CUST_0261,Agree,Agree,Confused,Agree,Disagree,Confused,Agree,Agree,Confused,Disagree
+PROD_027,Shampoo,CUST_0262,Confused,Agree,Disagree,Confused,Confused,Confused,Agree,Disagree,Agree,Agree
+PROD_027,Shampoo,CUST_0263,Confused,Agree,Disagree,Confused,Disagree,Confused,Agree,Disagree,Agree,Disagree
+PROD_027,Shampoo,CUST_0264,Confused,Agree,Agree,Confused,Disagree,Disagree,Agree,Agree,Confused,Disagree
+PROD_027,Shampoo,CUST_0265,Disagree,Disagree,Agree,Confused,Disagree,Agree,Agree,Disagree,Confused,Confused
+PROD_027,Shampoo,CUST_0266,Confused,Agree,Agree,Disagree,Agree,Disagree,Agree,Disagree,Disagree,Agree
+PROD_027,Shampoo,CUST_0267,Confused,Disagree,Disagree,Confused,Agree,Confused,Confused,Confused,Agree,Disagree
+PROD_027,Shampoo,CUST_0268,Disagree,Agree,Confused,Agree,Agree,Disagree,Disagree,Confused,Agree,Confused
+PROD_027,Shampoo,CUST_0269,Confused,Disagree,Agree,Confused,Agree,Disagree,Confused,Confused,Disagree,Confused
+PROD_027,Shampoo,CUST_0270,Agree,Disagree,Confused,Agree,Disagree,Disagree,Agree,Agree,Confused,Confused
+PROD_028,Lipstick,CUST_0271,Disagree,Agree,Confused,Disagree,Agree,Confused,Disagree,Disagree,Agree,Agree
+PROD_028,Lipstick,CUST_0272,Confused,Confused,Disagree,Disagree,Agree,Agree,Agree,Agree,Disagree,Confused
+PROD_028,Lipstick,CUST_0273,Confused,Confused,Confused,Confused,Disagree,Agree,Confused,Disagree,Disagree,Confused
+PROD_028,Lipstick,CUST_0274,Agree,Disagree,Disagree,Agree,Confused,Confused,Agree,Confused,Confused,Disagree
+PROD_028,Lipstick,CUST_0275,Confused,Disagree,Confused,Confused,Disagree,Disagree,Disagree,Disagree,Confused,Disagree
+PROD_028,Lipstick,CUST_0276,Confused,Confused,Confused,Agree,Confused,Confused,Disagree,Disagree,Disagree,Agree
+PROD_028,Lipstick,CUST_0277,Confused,Agree,Disagree,Disagree,Agree,Agree,Agree,Agree,Agree,Confused
+PROD_028,Lipstick,CUST_0278,Confused,Confused,Confused,Confused,Confused,Confused,Agree,Confused,Agree,Confused
+PROD_028,Lipstick,CUST_0279,Agree,Disagree,Agree,Agree,Confused,Confused,Confused,Disagree,Confused,Agree
+PROD_028,Lipstick,CUST_0280,Confused,Disagree,Disagree,Confused,Disagree,Disagree,Disagree,Disagree,Disagree,Agree
+PROD_029,Face Cream,CUST_0281,Disagree,Confused,Agree,Disagree,Agree,Confused,Agree,Confused,Agree,Agree
+PROD_029,Face Cream,CUST_0282,Confused,Confused,Confused,Agree,Confused,Disagree,Agree,Disagree,Disagree,Disagree
+PROD_029,Face Cream,CUST_0283,Confused,Agree,Confused,Disagree,Agree,Confused,Confused,Agree,Agree,Confused
+PROD_029,Face Cream,CUST_0284,Confused,Disagree,Disagree,Confused,Confused,Agree,Agree,Disagree,Disagree,Confused
+PROD_029,Face Cream,CUST_0285,Disagree,Confused,Confused,Agree,Confused,Agree,Confused,Agree,Disagree,Disagree
+PROD_029,Face Cream,CUST_0286,Confused,Agree,Disagree,Disagree,Agree,Agree,Agree,Agree,Confused,Disagree
+PROD_029,Face Cream,CUST_0287,Disagree,Confused,Agree,Confused,Disagree,Disagree,Disagree,Confused,Agree,Disagree
+PROD_029,Face Cream,CUST_0288,Disagree,Disagree,Disagree,Disagree,Agree,Disagree,Confused,Disagree,Agree,Disagree
+PROD_029,Face Cream,CUST_0289,Disagree,Confused,Disagree,Confused,Confused,Confused,Agree,Disagree,Agree,Confused
+PROD_029,Face Cream,CUST_0290,Agree,Agree,Disagree,Disagree,Disagree,Confused,Confused,Confused,Agree,Disagree
+PROD_030,Sunscreen,CUST_0291,Disagree,Disagree,Confused,Confused,Disagree,Disagree,Disagree,Disagree,Confused,Confused
+PROD_030,Sunscreen,CUST_0292,Disagree,Disagree,Agree,Agree,Disagree,Disagree,Agree,Agree,Disagree,Disagree
+PROD_030,Sunscreen,CUST_0293,Confused,Agree,Agree,Disagree,Agree,Disagree,Confused,Disagree,Agree,Confused
+PROD_030,Sunscreen,CUST_0294,Confused,Agree,Disagree,Agree,Confused,Confused,Disagree,Agree,Agree,Agree
+PROD_030,Sunscreen,CUST_0295,Confused,Disagree,Disagree,Confused,Disagree,Disagree,Confused,Confused,Confused,Agree
+PROD_030,Sunscreen,CUST_0296,Confused,Confused,Confused,Disagree,Agree,Agree,Confused,Agree,Disagree,Confused
+PROD_030,Sunscreen,CUST_0297,Agree,Confused,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree
+PROD_030,Sunscreen,CUST_0298,Agree,Confused,Agree,Confused,Disagree,Confused,Disagree,Agree,Confused,Confused
+PROD_030,Sunscreen,CUST_0299,Disagree,Agree,Confused,Disagree,Confused,Confused,Agree,Confused,Agree,Confused
+PROD_030,Sunscreen,CUST_0300,Agree,Confused,Disagree,Disagree,Agree,Confused,Agree,Agree,Confused,Agree
+PROD_031,Dining Table,CUST_0301,Agree,Disagree,Confused,Confused,Confused,Agree,Agree,Agree,Agree,Disagree
+PROD_031,Dining Table,CUST_0302,Agree,Agree,Agree,Disagree,Agree,Agree,Agree,Disagree,Confused,Agree
+PROD_031,Dining Table,CUST_0303,Disagree,Disagree,Agree,Agree,Agree,Confused,Confused,Agree,Agree,Confused
+PROD_031,Dining Table,CUST_0304,Disagree,Confused,Disagree,Agree,Confused,Disagree,Agree,Disagree,Confused,Confused
+PROD_031,Dining Table,CUST_0305,Disagree,Agree,Agree,Confused,Agree,Disagree,Agree,Disagree,Agree,Disagree
+PROD_031,Dining Table,CUST_0306,Disagree,Agree,Agree,Disagree,Disagree,Disagree,Agree,Agree,Confused,Agree
+PROD_031,Dining Table,CUST_0307,Disagree,Confused,Agree,Disagree,Confused,Confused,Agree,Agree,Confused,Disagree
+PROD_031,Dining Table,CUST_0308,Disagree,Confused,Disagree,Disagree,Confused,Confused,Agree,Disagree,Confused,Agree
+PROD_031,Dining Table,CUST_0309,Agree,Confused,Confused,Confused,Disagree,Confused,Agree,Disagree,Agree,Confused
+PROD_031,Dining Table,CUST_0310,Confused,Confused,Confused,Agree,Confused,Confused,Disagree,Confused,Disagree,Agree
+PROD_032,Chair,CUST_0311,Confused,Agree,Agree,Disagree,Confused,Agree,Disagree,Agree,Agree,Agree
+PROD_032,Chair,CUST_0312,Agree,Confused,Confused,Agree,Disagree,Disagree,Agree,Confused,Agree,Agree
+PROD_032,Chair,CUST_0313,Confused,Confused,Disagree,Agree,Agree,Confused,Agree,Disagree,Agree,Agree
+PROD_032,Chair,CUST_0314,Disagree,Agree,Confused,Disagree,Agree,Disagree,Confused,Disagree,Agree,Disagree
+PROD_032,Chair,CUST_0315,Confused,Disagree,Confused,Agree,Agree,Agree,Disagree,Agree,Agree,Disagree
+PROD_032,Chair,CUST_0316,Agree,Agree,Agree,Disagree,Confused,Confused,Confused,Agree,Confused,Confused
+PROD_032,Chair,CUST_0317,Disagree,Agree,Confused,Agree,Agree,Confused,Disagree,Agree,Disagree,Disagree
+PROD_032,Chair,CUST_0318,Agree,Confused,Disagree,Agree,Disagree,Confused,Confused,Agree,Disagree,Agree
+PROD_032,Chair,CUST_0319,Confused,Disagree,Disagree,Disagree,Agree,Agree,Disagree,Agree,Confused,Disagree
+PROD_032,Chair,CUST_0320,Agree,Disagree,Agree,Agree,Disagree,Agree,Confused,Confused,Agree,Confused
+PROD_033,Bed,CUST_0321,Agree,Disagree,Agree,Confused,Confused,Disagree,Confused,Agree,Agree,Disagree
+PROD_033,Bed,CUST_0322,Agree,Confused,Agree,Agree,Confused,Confused,Agree,Confused,Confused,Confused
+PROD_033,Bed,CUST_0323,Disagree,Agree,Disagree,Confused,Confused,Disagree,Confused,Disagree,Agree,Disagree
+PROD_033,Bed,CUST_0324,Agree,Disagree,Agree,Agree,Disagree,Agree,Confused,Disagree,Disagree,Disagree
+PROD_033,Bed,CUST_0325,Confused,Disagree,Agree,Agree,Disagree,Confused,Confused,Disagree,Disagree,Disagree
+PROD_033,Bed,CUST_0326,Disagree,Agree,Confused,Confused,Agree,Disagree,Agree,Disagree,Agree,Disagree
+PROD_033,Bed,CUST_0327,Agree,Confused,Confused,Agree,Disagree,Confused,Confused,Disagree,Confused,Agree
+PROD_033,Bed,CUST_0328,Disagree,Agree,Agree,Confused,Disagree,Agree,Agree,Disagree,Confused,Agree
+PROD_033,Bed,CUST_0329,Disagree,Agree,Agree,Disagree,Agree,Agree,Disagree,Agree,Confused,Disagree
+PROD_033,Bed,CUST_0330,Agree,Agree,Disagree,Agree,Agree,Agree,Agree,Disagree,Confused,Disagree
+PROD_034,Desk,CUST_0331,Confused,Agree,Disagree,Disagree,Disagree,Disagree,Agree,Confused,Confused,Confused
+PROD_034,Desk,CUST_0332,Agree,Agree,Agree,Confused,Disagree,Confused,Agree,Confused,Confused,Agree
+PROD_034,Desk,CUST_0333,Agree,Confused,Agree,Disagree,Confused,Confused,Disagree,Agree,Disagree,Disagree
+PROD_034,Desk,CUST_0334,Disagree,Disagree,Agree,Confused,Confused,Disagree,Confused,Confused,Disagree,Disagree
+PROD_034,Desk,CUST_0335,Confused,Agree,Disagree,Disagree,Confused,Agree,Confused,Confused,Disagree,Agree
+PROD_034,Desk,CUST_0336,Disagree,Confused,Confused,Confused,Disagree,Confused,Disagree,Confused,Disagree,Agree
+PROD_034,Desk,CUST_0337,Disagree,Confused,Agree,Confused,Disagree,Disagree,Agree,Agree,Confused,Agree
+PROD_034,Desk,CUST_0338,Disagree,Disagree,Agree,Confused,Agree,Agree,Disagree,Disagree,Disagree,Confused
+PROD_034,Desk,CUST_0339,Agree,Confused,Disagree,Agree,Agree,Confused,Agree,Agree,Confused,Agree
+PROD_034,Desk,CUST_0340,Disagree,Agree,Confused,Agree,Confused,Agree,Confused,Agree,Agree,Disagree
+PROD_035,Bookshelf,CUST_0341,Disagree,Agree,Disagree,Disagree,Agree,Disagree,Agree,Agree,Disagree,Agree
+PROD_035,Bookshelf,CUST_0342,Disagree,Confused,Agree,Disagree,Disagree,Agree,Confused,Confused,Disagree,Disagree
+PROD_035,Bookshelf,CUST_0343,Agree,Confused,Confused,Confused,Agree,Confused,Agree,Agree,Confused,Agree
+PROD_035,Bookshelf,CUST_0344,Disagree,Agree,Agree,Confused,Confused,Agree,Disagree,Agree,Agree,Agree
+PROD_035,Bookshelf,CUST_0345,Agree,Disagree,Confused,Disagree,Disagree,Agree,Disagree,Agree,Agree,Agree
+PROD_035,Bookshelf,CUST_0346,Confused,Disagree,Agree,Confused,Confused,Agree,Confused,Disagree,Disagree,Confused
+PROD_035,Bookshelf,CUST_0347,Confused,Disagree,Agree,Agree,Confused,Confused,Disagree,Agree,Confused,Confused
+PROD_035,Bookshelf,CUST_0348,Disagree,Agree,Disagree,Agree,Agree,Agree,Disagree,Confused,Disagree,Agree
+PROD_035,Bookshelf,CUST_0349,Agree,Agree,Disagree,Confused,Disagree,Agree,Disagree,Confused,Disagree,Confused
+PROD_035,Bookshelf,CUST_0350,Disagree,Agree,Agree,Disagree,Disagree,Disagree,Agree,Confused,Disagree,Disagree
+PROD_036,Microwave,CUST_0351,Confused,Agree,Agree,Disagree,Confused,Disagree,Agree,Confused,Confused,Confused
+PROD_036,Microwave,CUST_0352,Confused,Agree,Confused,Disagree,Disagree,Disagree,Confused,Confused,Agree,Agree
+PROD_036,Microwave,CUST_0353,Confused,Agree,Disagree,Agree,Confused,Disagree,Disagree,Confused,Agree,Disagree
+PROD_036,Microwave,CUST_0354,Agree,Confused,Confused,Confused,Confused,Confused,Disagree,Confused,Disagree,Confused
+PROD_036,Microwave,CUST_0355,Confused,Agree,Confused,Confused,Agree,Disagree,Agree,Agree,Confused,Confused
+PROD_036,Microwave,CUST_0356,Confused,Agree,Confused,Disagree,Agree,Agree,Agree,Disagree,Confused,Disagree
+PROD_036,Microwave,CUST_0357,Agree,Confused,Agree,Confused,Disagree,Disagree,Confused,Agree,Confused,Disagree
+PROD_036,Microwave,CUST_0358,Confused,Agree,Agree,Disagree,Disagree,Disagree,Disagree,Confused,Confused,Disagree
+PROD_036,Microwave,CUST_0359,Confused,Disagree,Disagree,Confused,Disagree,Confused,Confused,Agree,Confused,Confused
+PROD_036,Microwave,CUST_0360,Agree,Agree,Agree,Confused,Confused,Agree,Agree,Confused,Confused,Confused
+PROD_037,Blender,CUST_0361,Disagree,Agree,Disagree,Confused,Agree,Confused,Disagree,Agree,Agree,Disagree
+PROD_037,Blender,CUST_0362,Agree,Confused,Confused,Confused,Disagree,Disagree,Disagree,Confused,Agree,Confused
+PROD_037,Blender,CUST_0363,Confused,Agree,Disagree,Agree,Confused,Agree,Disagree,Disagree,Disagree,Agree
+PROD_037,Blender,CUST_0364,Disagree,Disagree,Disagree,Confused,Confused,Agree,Confused,Confused,Agree,Disagree
+PROD_037,Blender,CUST_0365,Confused,Confused,Confused,Confused,Confused,Disagree,Agree,Disagree,Confused,Agree
+PROD_037,Blender,CUST_0366,Disagree,Confused,Disagree,Agree,Disagree,Agree,Agree,Confused,Confused,Confused
+PROD_037,Blender,CUST_0367,Confused,Confused,Confused,Disagree,Confused,Confused,Confused,Disagree,Confused,Agree
+PROD_037,Blender,CUST_0368,Agree,Disagree,Confused,Disagree,Disagree,Confused,Disagree,Agree,Confused,Agree
+PROD_037,Blender,CUST_0369,Confused,Agree,Disagree,Confused,Disagree,Disagree,Disagree,Disagree,Confused,Disagree
+PROD_037,Blender,CUST_0370,Agree,Disagree,Confused,Confused,Disagree,Confused,Disagree,Agree,Confused,Confused
+PROD_038,Coffee Maker,CUST_0371,Confused,Disagree,Disagree,Agree,Disagree,Disagree,Disagree,Agree,Agree,Agree
+PROD_038,Coffee Maker,CUST_0372,Confused,Agree,Agree,Disagree,Agree,Confused,Confused,Disagree,Agree,Confused
+PROD_038,Coffee Maker,CUST_0373,Disagree,Agree,Disagree,Confused,Disagree,Agree,Disagree,Confused,Disagree,Agree
+PROD_038,Coffee Maker,CUST_0374,Disagree,Agree,Agree,Agree,Disagree,Agree,Confused,Confused,Confused,Agree
+PROD_038,Coffee Maker,CUST_0375,Disagree,Confused,Agree,Confused,Agree,Agree,Agree,Disagree,Confused,Confused
+PROD_038,Coffee Maker,CUST_0376,Agree,Disagree,Disagree,Confused,Disagree,Confused,Disagree,Agree,Confused,Agree
+PROD_038,Coffee Maker,CUST_0377,Agree,Confused,Agree,Confused,Confused,Confused,Agree,Disagree,Agree,Confused
+PROD_038,Coffee Maker,CUST_0378,Agree,Agree,Agree,Disagree,Confused,Agree,Confused,Confused,Agree,Confused
+PROD_038,Coffee Maker,CUST_0379,Agree,Agree,Disagree,Agree,Agree,Disagree,Agree,Confused,Agree,Agree
+PROD_038,Coffee Maker,CUST_0380,Disagree,Disagree,Disagree,Disagree,Disagree,Agree,Agree,Disagree,Confused,Disagree
+PROD_039,Toaster,CUST_0381,Disagree,Agree,Agree,Agree,Disagree,Agree,Disagree,Agree,Disagree,Agree
+PROD_039,Toaster,CUST_0382,Confused,Disagree,Disagree,Disagree,Confused,Agree,Confused,Confused,Confused,Agree
+PROD_039,Toaster,CUST_0383,Disagree,Confused,Disagree,Confused,Disagree,Agree,Disagree,Agree,Confused,Confused
+PROD_039,Toaster,CUST_0384,Disagree,Agree,Agree,Confused,Agree,Agree,Agree,Agree,Confused,Confused
+PROD_039,Toaster,CUST_0385,Agree,Confused,Confused,Disagree,Confused,Confused,Agree,Confused,Confused,Confused
+PROD_039,Toaster,CUST_0386,Agree,Disagree,Confused,Agree,Disagree,Agree,Confused,Disagree,Agree,Agree
+PROD_039,Toaster,CUST_0387,Confused,Disagree,Confused,Agree,Confused,Agree,Agree,Disagree,Agree,Agree
+PROD_039,Toaster,CUST_0388,Disagree,Confused,Agree,Confused,Disagree,Agree,Confused,Agree,Confused,Confused
+PROD_039,Toaster,CUST_0389,Disagree,Agree,Disagree,Disagree,Confused,Agree,Agree,Confused,Disagree,Disagree
+PROD_039,Toaster,CUST_0390,Confused,Disagree,Confused,Confused,Disagree,Disagree,Confused,Disagree,Confused,Agree
+PROD_040,Rice Cooker,CUST_0391,Agree,Agree,Disagree,Confused,Confused,Agree,Agree,Agree,Confused,Agree
+PROD_040,Rice Cooker,CUST_0392,Disagree,Disagree,Disagree,Disagree,Disagree,Confused,Confused,Disagree,Confused,Disagree
+PROD_040,Rice Cooker,CUST_0393,Disagree,Confused,Agree,Confused,Confused,Confused,Confused,Agree,Agree,Disagree
+PROD_040,Rice Cooker,CUST_0394,Disagree,Agree,Disagree,Confused,Confused,Disagree,Disagree,Confused,Confused,Agree
+PROD_040,Rice Cooker,CUST_0395,Disagree,Agree,Disagree,Confused,Agree,Agree,Agree,Agree,Disagree,Agree
+PROD_040,Rice Cooker,CUST_0396,Agree,Confused,Agree,Disagree,Confused,Confused,Confused,Agree,Confused,Agree
+PROD_040,Rice Cooker,CUST_0397,Disagree,Agree,Confused,Agree,Confused,Confused,Agree,Confused,Disagree,Confused
+PROD_040,Rice Cooker,CUST_0398,Confused,Confused,Agree,Confused,Confused,Confused,Disagree,Confused,Confused,Agree
+PROD_040,Rice Cooker,CUST_0399,Disagree,Agree,Confused,Confused,Agree,Confused,Disagree,Agree,Confused,Agree
+PROD_040,Rice Cooker,CUST_0400,Confused,Disagree,Agree,Agree,Disagree,Agree,Confused,Confused,Confused,Confused
+PROD_041,Yoga Mat,CUST_0401,Agree,Disagree,Agree,Disagree,Disagree,Disagree,Confused,Disagree,Confused,Agree
+PROD_041,Yoga Mat,CUST_0402,Confused,Confused,Confused,Confused,Confused,Disagree,Disagree,Confused,Confused,Disagree
+PROD_041,Yoga Mat,CUST_0403,Agree,Disagree,Confused,Disagree,Disagree,Agree,Confused,Disagree,Disagree,Confused
+PROD_041,Yoga Mat,CUST_0404,Agree,Agree,Disagree,Disagree,Confused,Agree,Confused,Agree,Agree,Agree
+PROD_041,Yoga Mat,CUST_0405,Agree,Confused,Disagree,Disagree,Confused,Agree,Disagree,Agree,Disagree,Agree
+PROD_041,Yoga Mat,CUST_0406,Disagree,Disagree,Disagree,Disagree,Disagree,Agree,Agree,Disagree,Confused,Confused
+PROD_041,Yoga Mat,CUST_0407,Disagree,Agree,Disagree,Agree,Agree,Agree,Confused,Agree,Disagree,Disagree
+PROD_041,Yoga Mat,CUST_0408,Agree,Agree,Disagree,Confused,Disagree,Agree,Disagree,Confused,Agree,Agree
+PROD_041,Yoga Mat,CUST_0409,Confused,Agree,Disagree,Disagree,Disagree,Confused,Disagree,Agree,Agree,Confused
+PROD_041,Yoga Mat,CUST_0410,Confused,Agree,Confused,Confused,Confused,Disagree,Disagree,Agree,Confused,Disagree
+PROD_042,Dumbbell,CUST_0411,Disagree,Disagree,Disagree,Confused,Confused,Agree,Disagree,Disagree,Agree,Agree
+PROD_042,Dumbbell,CUST_0412,Disagree,Confused,Confused,Agree,Disagree,Agree,Confused,Confused,Disagree,Agree
+PROD_042,Dumbbell,CUST_0413,Disagree,Disagree,Agree,Agree,Confused,Agree,Disagree,Confused,Agree,Disagree
+PROD_042,Dumbbell,CUST_0414,Confused,Agree,Agree,Confused,Agree,Confused,Disagree,Agree,Agree,Disagree
+PROD_042,Dumbbell,CUST_0415,Confused,Confused,Confused,Agree,Disagree,Confused,Confused,Disagree,Disagree,Confused
+PROD_042,Dumbbell,CUST_0416,Confused,Agree,Confused,Disagree,Disagree,Confused,Disagree,Disagree,Confused,Disagree
+PROD_042,Dumbbell,CUST_0417,Disagree,Agree,Disagree,Agree,Disagree,Confused,Confused,Disagree,Disagree,Confused
+PROD_042,Dumbbell,CUST_0418,Confused,Confused,Disagree,Disagree,Agree,Disagree,Disagree,Agree,Agree,Agree
+PROD_042,Dumbbell,CUST_0419,Confused,Confused,Confused,Agree,Disagree,Agree,Confused,Agree,Confused,Agree
+PROD_042,Dumbbell,CUST_0420,Agree,Disagree,Agree,Agree,Agree,Disagree,Confused,Disagree,Disagree,Confused
+PROD_043,Running Shoes,CUST_0421,Confused,Disagree,Confused,Agree,Confused,Disagree,Confused,Disagree,Agree,Agree
+PROD_043,Running Shoes,CUST_0422,Confused,Confused,Disagree,Confused,Agree,Agree,Confused,Agree,Confused,Agree
+PROD_043,Running Shoes,CUST_0423,Confused,Disagree,Disagree,Confused,Confused,Disagree,Disagree,Disagree,Agree,Disagree
+PROD_043,Running Shoes,CUST_0424,Disagree,Agree,Agree,Agree,Disagree,Disagree,Agree,Disagree,Confused,Disagree
+PROD_043,Running Shoes,CUST_0425,Disagree,Confused,Confused,Disagree,Disagree,Disagree,Confused,Disagree,Agree,Disagree
+PROD_043,Running Shoes,CUST_0426,Agree,Disagree,Confused,Agree,Agree,Disagree,Confused,Confused,Agree,Disagree
+PROD_043,Running Shoes,CUST_0427,Disagree,Confused,Agree,Disagree,Agree,Disagree,Confused,Confused,Disagree,Disagree
+PROD_043,Running Shoes,CUST_0428,Agree,Confused,Agree,Disagree,Confused,Disagree,Confused,Confused,Disagree,Agree
+PROD_043,Running Shoes,CUST_0429,Confused,Confused,Confused,Disagree,Confused,Agree,Disagree,Agree,Disagree,Confused
+PROD_043,Running Shoes,CUST_0430,Confused,Disagree,Agree,Agree,Agree,Agree,Confused,Confused,Disagree,Confused
+PROD_044,Gym Bag,CUST_0431,Agree,Confused,Disagree,Disagree,Confused,Disagree,Disagree,Agree,Disagree,Disagree
+PROD_044,Gym Bag,CUST_0432,Disagree,Agree,Disagree,Agree,Agree,Confused,Agree,Confused,Agree,Agree
+PROD_044,Gym Bag,CUST_0433,Agree,Confused,Confused,Agree,Disagree,Agree,Disagree,Confused,Disagree,Confused
+PROD_044,Gym Bag,CUST_0434,Agree,Agree,Agree,Confused,Agree,Agree,Confused,Disagree,Confused,Confused
+PROD_044,Gym Bag,CUST_0435,Disagree,Agree,Disagree,Agree,Confused,Agree,Confused,Disagree,Confused,Confused
+PROD_044,Gym Bag,CUST_0436,Confused,Agree,Disagree,Agree,Confused,Confused,Confused,Confused,Disagree,Disagree
+PROD_044,Gym Bag,CUST_0437,Confused,Disagree,Disagree,Confused,Agree,Agree,Disagree,Disagree,Disagree,Confused
+PROD_044,Gym Bag,CUST_0438,Confused,Agree,Disagree,Confused,Confused,Confused,Agree,Confused,Agree,Agree
+PROD_044,Gym Bag,CUST_0439,Disagree,Disagree,Confused,Agree,Disagree,Confused,Agree,Agree,Disagree,Disagree
+PROD_044,Gym Bag,CUST_0440,Confused,Confused,Confused,Agree,Agree,Agree,Confused,Confused,Agree,Disagree
+PROD_045,Treadmill,CUST_0441,Confused,Agree,Disagree,Agree,Disagree,Disagree,Disagree,Disagree,Disagree,Confused
+PROD_045,Treadmill,CUST_0442,Confused,Confused,Confused,Confused,Confused,Disagree,Agree,Agree,Agree,Agree
+PROD_045,Treadmill,CUST_0443,Confused,Confused,Disagree,Disagree,Confused,Agree,Agree,Confused,Confused,Confused
+PROD_045,Treadmill,CUST_0444,Confused,Agree,Confused,Confused,Agree,Confused,Agree,Disagree,Disagree,Agree
+PROD_045,Treadmill,CUST_0445,Agree,Confused,Disagree,Confused,Confused,Agree,Agree,Confused,Agree,Agree
+PROD_045,Treadmill,CUST_0446,Disagree,Confused,Confused,Agree,Agree,Agree,Agree,Confused,Confused,Disagree
+PROD_045,Treadmill,CUST_0447,Disagree,Agree,Disagree,Confused,Agree,Agree,Disagree,Confused,Confused,Confused
+PROD_045,Treadmill,CUST_0448,Disagree,Disagree,Disagree,Agree,Disagree,Confused,Agree,Disagree,Disagree,Disagree
+PROD_045,Treadmill,CUST_0449,Confused,Agree,Disagree,Disagree,Confused,Disagree,Disagree,Confused,Disagree,Agree
+PROD_045,Treadmill,CUST_0450,Disagree,Agree,Confused,Disagree,Disagree,Agree,Agree,Disagree,Confused,Confused
+PROD_046,Bicycle,CUST_0451,Confused,Confused,Disagree,Disagree,Disagree,Agree,Confused,Disagree,Agree,Confused
+PROD_046,Bicycle,CUST_0452,Disagree,Disagree,Disagree,Disagree,Confused,Agree,Disagree,Agree,Disagree,Disagree
+PROD_046,Bicycle,CUST_0453,Confused,Confused,Disagree,Agree,Disagree,Disagree,Disagree,Disagree,Agree,Disagree
+PROD_046,Bicycle,CUST_0454,Disagree,Agree,Agree,Agree,Disagree,Confused,Confused,Disagree,Agree,Disagree
+PROD_046,Bicycle,CUST_0455,Agree,Confused,Agree,Confused,Agree,Disagree,Disagree,Disagree,Disagree,Confused
+PROD_046,Bicycle,CUST_0456,Disagree,Confused,Disagree,Disagree,Agree,Agree,Confused,Disagree,Agree,Agree
+PROD_046,Bicycle,CUST_0457,Confused,Disagree,Agree,Disagree,Confused,Agree,Confused,Agree,Agree,Confused
+PROD_046,Bicycle,CUST_0458,Confused,Agree,Disagree,Disagree,Confused,Confused,Agree,Agree,Disagree,Agree
+PROD_046,Bicycle,CUST_0459,Agree,Agree,Disagree,Agree,Confused,Confused,Agree,Confused,Confused,Confused
+PROD_046,Bicycle,CUST_0460,Agree,Confused,Disagree,Agree,Disagree,Confused,Agree,Agree,Agree,Confused
+PROD_047,Helmet,CUST_0461,Agree,Confused,Agree,Confused,Disagree,Disagree,Disagree,Confused,Disagree,Agree
+PROD_047,Helmet,CUST_0462,Disagree,Agree,Disagree,Agree,Agree,Confused,Agree,Agree,Agree,Confused
+PROD_047,Helmet,CUST_0463,Confused,Disagree,Agree,Disagree,Disagree,Disagree,Disagree,Confused,Disagree,Disagree
+PROD_047,Helmet,CUST_0464,Disagree,Agree,Confused,Agree,Disagree,Confused,Agree,Agree,Confused,Confused
+PROD_047,Helmet,CUST_0465,Confused,Agree,Disagree,Disagree,Agree,Disagree,Agree,Disagree,Agree,Agree
+PROD_047,Helmet,CUST_0466,Confused,Confused,Confused,Disagree,Disagree,Disagree,Agree,Agree,Agree,Disagree
+PROD_047,Helmet,CUST_0467,Confused,Confused,Confused,Confused,Agree,Agree,Disagree,Disagree,Agree,Agree
+PROD_047,Helmet,CUST_0468,Confused,Disagree,Agree,Confused,Confused,Disagree,Disagree,Confused,Confused,Disagree
+PROD_047,Helmet,CUST_0469,Disagree,Agree,Disagree,Agree,Confused,Disagree,Confused,Agree,Agree,Disagree
+PROD_047,Helmet,CUST_0470,Agree,Agree,Confused,Confused,Disagree,Disagree,Agree,Disagree,Agree,Agree
+PROD_048,Gloves,CUST_0471,Disagree,Disagree,Agree,Confused,Confused,Disagree,Agree,Agree,Agree,Agree
+PROD_048,Gloves,CUST_0472,Confused,Disagree,Confused,Agree,Disagree,Confused,Confused,Confused,Confused,Agree
+PROD_048,Gloves,CUST_0473,Disagree,Agree,Disagree,Confused,Agree,Confused,Disagree,Confused,Agree,Disagree
+PROD_048,Gloves,CUST_0474,Agree,Confused,Disagree,Agree,Agree,Agree,Agree,Disagree,Confused,Disagree
+PROD_048,Gloves,CUST_0475,Disagree,Agree,Agree,Confused,Disagree,Confused,Disagree,Confused,Disagree,Agree
+PROD_048,Gloves,CUST_0476,Confused,Agree,Agree,Confused,Disagree,Disagree,Agree,Agree,Confused,Agree
+PROD_048,Gloves,CUST_0477,Confused,Confused,Agree,Confused,Confused,Disagree,Disagree,Confused,Disagree,Confused
+PROD_048,Gloves,CUST_0478,Agree,Agree,Disagree,Disagree,Confused,Agree,Confused,Disagree,Agree,Confused
+PROD_048,Gloves,CUST_0479,Disagree,Confused,Agree,Confused,Agree,Confused,Disagree,Agree,Agree,Agree
+PROD_048,Gloves,CUST_0480,Confused,Confused,Confused,Disagree,Disagree,Confused,Agree,Confused,Confused,Agree
+PROD_049,Socks,CUST_0481,Confused,Confused,Confused,Confused,Disagree,Agree,Disagree,Confused,Disagree,Confused
+PROD_049,Socks,CUST_0482,Agree,Disagree,Disagree,Disagree,Disagree,Confused,Confused,Disagree,Disagree,Confused
+PROD_049,Socks,CUST_0483,Disagree,Agree,Agree,Agree,Agree,Disagree,Confused,Agree,Confused,Agree
+PROD_049,Socks,CUST_0484,Agree,Confused,Confused,Confused,Confused,Confused,Confused,Confused,Disagree,Disagree
+PROD_049,Socks,CUST_0485,Confused,Agree,Confused,Confused,Disagree,Confused,Confused,Agree,Agree,Agree
+PROD_049,Socks,CUST_0486,Agree,Agree,Confused,Agree,Confused,Confused,Agree,Disagree,Agree,Disagree
+PROD_049,Socks,CUST_0487,Disagree,Agree,Agree,Disagree,Confused,Confused,Agree,Confused,Disagree,Disagree
+PROD_049,Socks,CUST_0488,Confused,Agree,Disagree,Confused,Agree,Disagree,Confused,Disagree,Agree,Confused
+PROD_049,Socks,CUST_0489,Agree,Agree,Agree,Disagree,Confused,Disagree,Disagree,Disagree,Confused,Confused
+PROD_049,Socks,CUST_0490,Agree,Agree,Disagree,Agree,Confused,Confused,Confused,Confused,Confused,Disagree
+PROD_050,Towel,CUST_0491,Agree,Confused,Agree,Agree,Confused,Agree,Disagree,Disagree,Agree,Confused
+PROD_050,Towel,CUST_0492,Confused,Confused,Disagree,Confused,Confused,Disagree,Agree,Confused,Confused,Confused
+PROD_050,Towel,CUST_0493,Confused,Confused,Agree,Disagree,Disagree,Agree,Confused,Confused,Disagree,Confused
+PROD_050,Towel,CUST_0494,Agree,Disagree,Agree,Agree,Confused,Agree,Disagree,Confused,Confused,Disagree
+PROD_050,Towel,CUST_0495,Disagree,Agree,Confused,Confused,Confused,Disagree,Agree,Agree,Agree,Agree
+PROD_050,Towel,CUST_0496,Agree,Agree,Disagree,Agree,Disagree,Disagree,Agree,Confused,Confused,Agree
+PROD_050,Towel,CUST_0497,Agree,Agree,Confused,Agree,Agree,Confused,Confused,Disagree,Disagree,Confused
+PROD_050,Towel,CUST_0498,Disagree,Disagree,Confused,Confused,Agree,Disagree,Confused,Confused,Disagree,Disagree
+PROD_050,Towel,CUST_0499,Agree,Confused,Agree,Disagree,Confused,Agree,Disagree,Confused,Agree,Agree
+PROD_050,Towel,CUST_0500,Disagree,Agree,Agree,Agree,Disagree,Disagree,Disagree,Disagree,Disagree,Disagree
